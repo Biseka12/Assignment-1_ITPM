@@ -1,0 +1,13 @@
+{
+  "name": "it23615120",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.58.1",
+    "xlsx": "^0.18.5"
+  }
+}
